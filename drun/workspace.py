@@ -1,8 +1,3 @@
-"""File-system tools for an agent, restricted to a dedicated workspace.
-
-The implementation is based on the Workspace component from
-Bit-zevs/Drun@lab-1/drun-assistant.
-"""
 
 import os
 import re
